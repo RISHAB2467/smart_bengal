@@ -1,0 +1,11 @@
+timestamp,location,latitude,longitude,vehicle_count,avg_speed_kmh,congestion_level
+2024-01-01 08:00,Park Street,22.5546,88.3516,450,15,high
+2024-01-01 08:00,Esplanade,22.5697,88.3503,320,25,medium
+2024-01-01 09:00,Howrah Bridge,22.5851,88.3476,680,10,high
+2024-01-01 10:00,EM Bypass,22.5418,88.4042,290,45,low
+2024-01-01 11:00,Salt Lake,22.5726,88.4367,210,55,low
+2024-01-01 12:00,Dharmatala,22.5656,88.3516,380,20,medium
+2024-01-01 13:00,Sealdah,22.5697,88.3697,420,18,high
+2024-01-01 14:00,VIP Road,22.6507,88.4411,150,60,low
+2024-01-01 15:00,Airport Gate,22.6520,88.4463,340,35,medium
+2024-01-01 16:00,Rajarhat,22.6208,88.4640,280,40,medium

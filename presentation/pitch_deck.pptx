@@ -1,0 +1,104 @@
+# Pitch Deck Placeholder
+
+This file should contain the PowerPoint/Google Slides presentation.
+
+## Suggested Slide Structure:
+
+### Slide 1: Title
+- Smart Bengal
+- Intelligent Civic Management Platform
+- Team names and logos
+
+### Slide 2: Problem Statement
+- Urban challenges in West Bengal
+- Flood disasters
+- Energy wastage
+- Traffic congestion
+- Slow complaint resolution
+
+### Slide 3: Solution
+- AI-powered platform
+- Real-time monitoring
+- Predictive analytics
+- Citizen engagement
+
+### Slide 4: Key Features
+- Flood Prediction
+- Energy Management
+- Traffic Monitoring
+- Complaint System
+
+### Slide 5: Architecture
+- Frontend: React
+- Backend: Flask
+- Database: PostgreSQL
+- ML: scikit-learn
+
+### Slide 6: Technology Stack
+- List all technologies used
+- Icons/logos of technologies
+
+### Slide 7: Flood Prediction
+- How it works
+- ML model details
+- Accuracy metrics
+- Screenshot
+
+### Slide 8: Energy Dashboard
+- Real-time monitoring
+- Demand forecasting
+- Zone-wise analysis
+- Screenshot
+
+### Slide 9: Traffic Heatmap
+- Live visualization
+- Congestion detection
+- Route optimization
+- Screenshot
+
+### Slide 10: Complaint System
+- Gamification
+- Leaderboard
+- Points system
+- Screenshot
+
+### Slide 11: Demo Screenshots
+- Multiple screenshots of the application
+- Highlight key features
+
+### Slide 12: ML Models
+- Models used
+- Training datasets
+- Accuracy metrics
+- Evaluation results
+
+### Slide 13: Impact
+- Proactive governance
+- Citizen empowerment
+- Cost savings
+- Efficiency improvements
+
+### Slide 14: Market Potential
+- Target audience
+- Similar solutions
+- Competitive advantages
+
+### Slide 15: Future Roadmap
+- Mobile app
+- IoT integration
+- Multi-city expansion
+- Advanced analytics
+
+### Slide 16: Team
+- Team member photos
+- Roles and responsibilities
+- Contact information
+
+### Slide 17: Thank You
+- Q&A invitation
+- Contact details
+- GitHub repository link
+
+---
+
+Replace this file with your actual PowerPoint (.pptx) file.

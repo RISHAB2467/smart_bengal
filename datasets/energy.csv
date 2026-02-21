@@ -1,0 +1,11 @@
+timestamp,zone,consumption_kwh,demand_mw,generation_mw,temperature_c,day_of_week
+2024-01-01 00:00,North,12500,145,160,18,Monday
+2024-01-01 01:00,North,10200,120,160,17,Monday
+2024-01-01 02:00,North,9800,115,160,16,Monday
+2024-01-01 06:00,South,15600,180,200,19,Monday
+2024-01-01 07:00,South,18900,220,230,20,Monday
+2024-01-01 08:00,South,22300,260,270,22,Monday
+2024-01-01 12:00,Central,25600,300,310,28,Monday
+2024-01-01 13:00,Central,26800,315,320,30,Monday
+2024-01-01 18:00,East,23400,275,285,26,Monday
+2024-01-01 19:00,East,24700,290,295,24,Monday

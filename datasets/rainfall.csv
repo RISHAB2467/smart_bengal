@@ -1,0 +1,11 @@
+date,location,rainfall_mm,water_level_m,flood_occurred
+2024-01-01,Kolkata,45.2,2.3,0
+2024-01-02,Kolkata,78.5,3.1,0
+2024-01-03,Kolkata,112.3,4.5,1
+2024-01-04,Howrah,34.1,1.8,0
+2024-01-05,Howrah,156.7,5.2,1
+2024-01-06,Siliguri,23.4,1.2,0
+2024-01-07,Siliguri,89.2,3.4,0
+2024-01-08,Darjeeling,201.3,6.1,1
+2024-01-09,Asansol,67.8,2.9,0
+2024-01-10,Durgapur,145.6,4.8,1
